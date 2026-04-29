@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Genesis of Peace: Creation of the UN</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap');
+        
+        :root {
+            --un-blue: #009edb;
+            --un-dark: #003366;
+            --un-gold: #d4af37;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #f0f4f8;
+        }
+
+        .serif { font-family: 'Playfair Display', serif; }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(0, 51, 102, 0.7), rgba(0, 51, 102, 0.9)), 
+                        url('https://images.unsplash.com/photo-1541844053589-3462d48979e2?auto=format&fit=crop&q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* Fact section background with the iconic circle meeting structure */
+        .fact-bg-overlay {
+            background: linear-gradient(rgba(240, 244, 248, 0.94), rgba(240, 244, 248, 0.94)), 
+                        url('https://upload.wikimedia.org/wikipedia/commons/b/b1/United_Nations_Conference_on_International_Organization_San_Francisco.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .discovery-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            perspective: 1000px;
+            backdrop-filter: blur(8px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .discovery-card:hover {
+            transform: scale(1.03);
+            z-index: 10;
+        }
+
+        /* Subtle watermark visuals for the cards */
+        .card-visual-hint {
+            position: absolute;
+            bottom: -10px;
+            right: -10px;
+            font-size: 5rem;
+            opacity: 0.05;
+            transform: rotate(-15deg);
+        }
+
+        .icon-circle {
+            width: 50px;
+            height: 50px;
+            background: rgba(0, 158, 219, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            color: var(--un-blue);
+        }
+
+        .nav-link:after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: var(--un-blue);
+            transition: width .3s;
+        }
+        .nav-link:hover:after { width: 100%; }
+
+        .citation-link {
+            color: var(--un-blue);
+            text-decoration: underline;
+            transition: color 0.2s;
+        }
+        .citation-link:hover {
+            color: var(--un-dark);
+        }
+
+        .image-overlay {
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <span class="font-black text-3xl tracking-tighter text-sky-600">UN</span>
+                <div class="w-px h-6 bg-slate-200 mx-1"></div>
+                <span class="font-bold text-xl tracking-tight text-slate-900 uppercase">Founding History</span>
+            </div>
+            <div class="hidden md:flex gap-8 font-medium text-xs uppercase tracking-widest">
+                <a href="#discovery" class="nav-link hover:text-sky-600">The Big 12 Facts</a>
+                <a href="#visuals" class="nav-link hover:text-sky-600">Visual Gallery</a>
+                <a href="#structure" class="nav-link hover:text-sky-600">The Charter</a>
+                <a href="#citations" class="nav-link hover:text-sky-600">Citations</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero-gradient h-[60vh] flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-4xl">
+            <div class="inline-block px-4 py-1 border border-sky-400 rounded-full text-sm font-semibold mb-6 tracking-widest uppercase bg-sky-900/30">Official History</div>
+            <h1 class="serif text-5xl md:text-7xl mb-6">The Creation of the UN</h1>
+            <p class="text-xl md:text-2xl font-light max-w-2xl mx-auto text-sky-100">
+                How 50 nations united in 1945 to save future generations from the scourge of war.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 py-16">
+        
+        <!-- Fact Discovery Grid with the Circle Meeting Background -->
+        <section id="discovery" class="mb-32 fact-bg-overlay p-8 md:p-16 rounded-[3rem] shadow-inner border border-slate-200">
+            <div class="text-center mb-16">
+                <h2 class="serif text-4xl mb-4 text-slate-900">UN Founding Facts</h2>
+                <p class="text-slate-600 max-w-xl mx-auto bg-white/60 inline-block px-4 py-1 rounded-full backdrop-blur-md border border-white/50">Explore the 12 pivotal milestones that defined the birth of the UN.</p>
+                <div class="w-16 h-1 bg-sky-600 mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Fact 1 -->
+                <div class="discovery-card bg-white/95 p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl">
+                    <i class="fa-solid fa-users card-visual-hint"></i>
+                    <div class="icon-circle"><i class="fa-solid fa-flag"></i></div>
+                    <h3 class="font-bold text-lg mb-3">#1 The San Francisco Meeting</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">In 1945, with the world in ruins, representatives from 50 countries met from April 25 to June 26 to draft and sign the UN Charter.</p>
+                </div>
+
+                <!-- Fact 2 -->
+                <div class="discovery-card bg-white/95 p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl">
+                    <i class="fa-solid fa-map card-visual-hint"></i>
+                    <div class="icon-circle"><i class="fa-solid fa-pen-nib"></i></div>
+                    <h3 class="font-bold text-lg mb-3">#2 Dumbarton Oaks</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">Founding members (U.S., UK, USSR, China) met in late 1944 in Washington D.C. to draft the blueprint for collective security.</p>
+                </div>
+
+                <!-- Fact 3 -->
+                <div class="discovery-card bg-white/95 p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl">
+                    <i class="fa-solid fa-stamp card-visual-hint"></i>
+                    <div class="icon-circle"><i class="fa-solid fa-check-double"></i></div>
+                    <h3 class="font-bold text-lg mb-3">#3 U.S. Approval</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">A historic moment of unity: The U.S. Senate approved the UN Charter on July 28, 1945, with a nearly unanimous vote of 89 to 2.</p>
+                </div>
+
+                <!-- Fact 4 -->
+                <div class="discovery-card bg-white/95 p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl">
+                    <i class="fa-solid fa-building card-visual-hint"></i>
+                    <div class="icon-circle"><i class="fa-solid fa-landmark-dome"></i></div>
+                    <h3 class="font-bold text-lg mb-3">#4 The Predecessor</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">The League of Nations, established in 1919 after WWI, served as the initial attempt at global cooperation before the UN was founded.</p>
+                </div>
+
+                <!-- Fact 5 -->
+                <div class="discovery-card bg-white/95 p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl">
+                    <i class="fa-solid fa-microphone-lines card-visual-hint"></i>
+                    <div class="icon-circle"><i class="fa-solid fa-eye"></i></div>
+                    <h3 class="font-bold text-lg mb-3">#5 Roosevelt's Prophecy</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">In 1923, FDR warned that allowing a small minority to block the majority's will would lead to failure, a lesson applied to the UN's design.</p>
+                </div>
+
+                <!-- Fact 6 -->
+                <div class="discovery-card bg-white/95 p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl">
+                    <i class="fa-solid fa-file-contract card-visual-hint"></i>
+                    <div class="icon-circle"><i class="fa-solid fa-handshake"></i></div>
+                    <h3 class="font-bold text-lg mb-3">#6 Common Principles</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">On Jan 1, 1942, shortly after Pearl Harbor, 26 nations formally adopted the principles of the Atlantic Charter to fight together.</p>
+                </div>
+
+                <!-- Fact 7 -->
+                <div class="discovery-card bg-white/95 p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl">
+                    <i class="fa-solid fa-diagram-project card-visual-hint"></i>
+                    <div class="icon-circle"><i class="fa-solid fa-sitemap"></i></div>
+                    <h3 class="font-bold text-lg mb-3">#7 Six Principal Divisions</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">The final agreement created a balanced system: General Assembly, Security Council, ECOSOC, World Court, Trusteeship Council, and Secretariat.</p>
+                </div>
+
+                <!-- Fact 8 -->
+                <div class="discovery-card bg-white/95 p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl">
+                    <i class="fa-solid fa-scroll card-visual-hint"></i>
+                    <div class="icon-circle"><i class="fa-solid fa-scroll"></i></div>
+                    <h3 class="font-bold text-lg mb-3">#8 The Founding Treaty</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">The UN Charter is the core treaty that pledges to "save succeeding generations from the scourge of war," its highest mission.</p>
+                </div>
+
+                <!-- Fact 9 -->
+                <div class="discovery-card bg-white/95 p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl">
+                    <i class="fa-solid fa-ship card-visual-hint"></i>
+                    <div class="icon-circle"><i class="fa-solid fa-anchor"></i></div>
+                    <h3 class="font-bold text-lg mb-3">#9 The Atlantic Charter</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">A 1941 joint declaration between the U.S. and Great Britain laid the vital groundwork and moral foundation for the UN.</p>
+                </div>
+
+                <!-- Fact 10 -->
+                <div class="discovery-card bg-white/95 p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl">
+                    <i class="fa-solid fa-user-tie card-visual-hint"></i>
+                    <div class="icon-circle"><i class="fa-solid fa-user-tie"></i></div>
+                    <h3 class="font-bold text-lg mb-3">#10 The First Secretary</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">Trygve Lie of Norway made history in February 1946 when he was elected as the first-ever Secretary-General of the UN.</p>
+                </div>
+
+                <!-- Fact 11 -->
+                <div class="discovery-card bg-white/95 p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl">
+                    <i class="fa-solid fa-globe card-visual-hint"></i>
+                    <div class="icon-circle"><i class="fa-solid fa-diagram-project"></i></div>
+                    <h3 class="font-bold text-lg mb-3">#11 Main Organs</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">The Charter established six main bodies to handle everything from peace and security to international law and social welfare.</p>
+                </div>
+
+                <!-- Fact 12 -->
+                <div class="discovery-card bg-white/95 p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-xl">
+                    <i class="fa-solid fa-pen card-visual-hint"></i>
+                    <div class="icon-circle"><i class="fa-solid fa-quote-left"></i></div>
+                    <h3 class="font-bold text-lg mb-3">#12 Coining the Name</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">FDR actually coined the term "United Nations" in 1942 to describe the war alliance fighting the Axis powers, before it became a peace organization.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Visual Gallery Section -->
+        <section id="visuals" class="mb-32">
+            <div class="text-center mb-12">
+                <h2 class="serif text-4xl mb-4 text-slate-900">UN Historical Gallery</h2>
+                <p class="text-slate-500">Supporting the facts with visual representations of the era.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="relative overflow-hidden rounded-3xl group h-80 shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&q=80&w=2000" alt="Diplomacy" class="object-cover w-full h-full transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 image-overlay flex flex-col justify-end p-8 text-white">
+                        <h4 class="font-bold text-xl">The Spirit of San Francisco</h4>
+                        <p class="text-sm text-slate-200">Where 50 nations gathered in 1945 to draft the future of peace.</p>
+                    </div>
+                </div>
+                <div class="relative overflow-hidden rounded-3xl group h-80 shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1453904300235-0f2f60b15b5d?auto=format&fit=crop&q=80&w=2000" alt="New York UN" class="object-cover w-full h-full transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 image-overlay flex flex-col justify-end p-8 text-white">
+                        <h4 class="font-bold text-xl">A Lasting Legacy</h4>
+                        <p class="text-sm text-slate-200">The transition from a war-time alliance to a global peacekeeping body.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Structure Section -->
+        <section id="structure" class="mb-32 bg-sky-950 text-white p-12 rounded-[3rem] shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-10 opacity-10">
+                <i class="fa-solid fa-earth-americas text-[15rem]"></i>
+            </div>
+            <div class="relative z-10">
+                <h2 class="serif text-4xl mb-8 border-b border-sky-800 pb-4 inline-block">UN Architecture</h2>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <p class="text-sky-100 text-lg leading-relaxed mb-6">
+                            The "Six Principal Divisions" mentioned in Fact #7 were designed to ensure that no single aspect of global stability was ignored. This structure was the key to moving beyond the failures of the League of Nations.
+                        </p>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-4 bg-sky-900/40 p-3 rounded-lg"><i class="fa-solid fa-users-viewfinder text-sky-400"></i> General Assembly</div>
+                            <div class="flex items-center gap-4 bg-sky-900/40 p-3 rounded-lg"><i class="fa-solid fa-shield-halved text-sky-400"></i> Security Council</div>
+                            <div class="flex items-center gap-4 bg-sky-900/40 p-3 rounded-lg"><i class="fa-solid fa-gavel text-sky-400"></i> International Court of Justice</div>
+                        </div>
+                    </div>
+                    <div class="bg-white/5 p-8 rounded-2xl border border-white/10 backdrop-blur-sm">
+                        <h3 class="font-bold text-sky-400 mb-4">The Preamble's Promise</h3>
+                        <p class="italic font-light text-sky-50 leading-loose">
+                            "We the peoples of the United Nations determined to save succeeding generations from the scourge of war, which twice in our lifetime has brought untold sorrow to mankind..."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clickable Citations / Bibliography -->
+        <section id="citations" class="mb-12">
+            <div class="text-center mb-12">
+                <h2 class="serif text-4xl mb-4 text-slate-900">Bibliography</h2>
+                <p class="text-slate-500 italic">Chicago Manual of Style, 17th Edition</p>
+            </div>
+
+            <div class="grid gap-4 max-w-5xl mx-auto">
+                <!-- Source 1 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col md:flex-row md:items-center gap-4">
+                    <div class="bg-sky-100 text-sky-600 px-3 py-1 rounded text-xs font-bold w-fit">FACTS 1, 8, 11</div>
+                    <p class="text-sm text-slate-700 flex-1">
+                        "History of the United Nations." United Nations. Accessed April 24, 2026. 
+                        <a href="https://www.un.org/en/about-us/history-of-the-un" target="_blank" class="citation-link">https://www.un.org/en/about-us/history-of-the-un</a>
+                    </p>
+                </div>
+
+                <!-- Source 2 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col md:flex-row md:items-center gap-4">
+                    <div class="bg-sky-100 text-sky-600 px-3 py-1 rounded text-xs font-bold w-fit">FACTS 2, 3</div>
+                    <p class="text-sm text-slate-700 flex-1">
+                        "The Formation of the United Nations, 1945." Office of the Historian. U.S. Dept of State. Accessed April 24, 2026. 
+                        <a href="https://history.state.gov/milestones/1937-1945/un" target="_blank" class="citation-link">https://history.state.gov/milestones/1937-1945/un</a>
+                    </p>
+                </div>
+
+                <!-- Source 3 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col md:flex-row md:items-center gap-4">
+                    <div class="bg-sky-100 text-sky-600 px-3 py-1 rounded text-xs font-bold w-fit">FACT 4</div>
+                    <p class="text-sm text-slate-700 flex-1">
+                        "History of the UN: League of Nations." UNCW Library. Accessed April 24, 2026. 
+                        <a href="https://libguides.uncw.edu/c.php?g=1470934&p=10948164" target="_blank" class="citation-link">https://libguides.uncw.edu/c.php?g=1470934&p=10948164</a>
+                    </p>
+                </div>
+
+                <!-- Source 4 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col md:flex-row md:items-center gap-4">
+                    <div class="bg-sky-100 text-sky-600 px-3 py-1 rounded text-xs font-bold w-fit">FACTS 5, 6, 7</div>
+                    <p class="text-sm text-slate-700 flex-1">
+                        "The Creation of the United Nations." Council on Foreign Relations. Accessed April 24, 2026. 
+                        <a href="https://www.cfr.org/ten-best-ten-worst-us-foreign-policy-decisions/creation-of-the-united-nations/" target="_blank" class="citation-link">https://www.cfr.org/ten-best-ten-worst-us-foreign-policy-decisions/creation-of-the-united-nations/</a>
+                    </p>
+                </div>
+
+                <!-- Source 5 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col md:flex-row md:items-center gap-4">
+                    <div class="bg-sky-100 text-sky-600 px-3 py-1 rounded text-xs font-bold w-fit">FACT 9</div>
+                    <p class="text-sm text-slate-700 flex-1">
+                        "Primary Sources: The Atlantic Charter." SNHU Library. Accessed April 24, 2026. 
+                        <a href="https://libguides.snhu.edu/c.php?g=1184812&p=8902740" target="_blank" class="citation-link">https://libguides.snhu.edu/c.php?g=1184812&p=8902740</a>
+                    </p>
+                </div>
+
+                <!-- Source 6 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col md:flex-row md:items-center gap-4">
+                    <div class="bg-sky-100 text-sky-600 px-3 py-1 rounded text-xs font-bold w-fit">FACT 10</div>
+                    <p class="text-sm text-slate-700 flex-1">
+                        "United Nations." Wikipedia, The Free Encyclopedia. Accessed April 24, 2026. 
+                        <a href="https://en.wikipedia.org/wiki/United_Nations" target="_blank" class="citation-link">https://en.wikipedia.org/wiki/United_Nations</a>
+                    </p>
+                </div>
+
+                <!-- Source 7 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col md:flex-row md:items-center gap-4">
+                    <div class="bg-sky-100 text-sky-600 px-3 py-1 rounded text-xs font-bold w-fit">FACT 12</div>
+                    <p class="text-sm text-slate-700 flex-1">
+                        "United Nations: Coining the Name." UN Dag Hammarskjöld Library. Accessed April 24, 2026. 
+                        <a href="https://ask.un.org/faq/14629" target="_blank" class="citation-link">https://ask.un.org/faq/14629</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white py-12 border-t">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <div class="flex justify-center gap-6 mb-6 text-slate-400 text-xl">
+                <i class="fa-solid fa-earth-americas"></i>
+                <i class="fa-solid fa-handshake-simple"></i>
+                <i class="fa-solid fa-scale-balanced"></i>
+            </div>
+            <p class="text-slate-500 font-bold uppercase tracking-widest text-xs">UN History Project 2026</p>
+            <p class="text-slate-400 text-sm mt-2">Historical Research Component</p>
+        </div>
+    </footer>
+
+    <script>
+        // Reveal elements on scroll for high-end feel
+        const revealElements = document.querySelectorAll('.discovery-card, .relative.group');
+        
+        const scrollObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.8s ease-out';
+            scrollObserver.observe(el);
+        });
+    </script>
+</body>
+</html>
